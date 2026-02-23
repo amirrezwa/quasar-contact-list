@@ -1,7 +1,9 @@
 <template>
-  <q-page> </q-page>
+  <div></div>
 </template>
 
 <script setup lang="ts">
-//
+defineOptions({
+  name: 'ErrorPage404',
+});
 </script>
